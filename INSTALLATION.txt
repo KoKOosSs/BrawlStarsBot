@@ -1,0 +1,273 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║         ROBLOX ULTIMATE TOWER DEFENSE - AUTOFARM BOT                         ║
+║                     Installation & Setup Guide                               ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📦 WHAT'S INCLUDED
+═══════════════════════════════════════════════════════════════════════════════
+
+✓ roblox_utd_autofarm.py    - Main autofarm bot (13KB)
+✓ utd_position_finder.py    - Tool to find tower positions (5.8KB)
+✓ utd_test.py               - Dependency verification script (5.4KB)
+✓ start_utd_bot.py          - Easy launcher menu (4.2KB)
+✓ utd_config.json           - Configuration file (1.4KB)
+✓ utd_requirements.txt      - Python dependencies list
+✓ UTD_README.md             - Full documentation (7KB)
+✓ QUICKSTART.md             - Quick start guide (4.6KB)
+✓ UTD_BOT_SUMMARY.md        - Complete summary (7.4KB)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 QUICK INSTALLATION (5 MINUTES)
+═══════════════════════════════════════════════════════════════════════════════
+
+STEP 1: Install Python Dependencies
+───────────────────────────────────────────────────────────────────────────────
+Open Command Prompt or PowerShell and run:
+
+    pip install pyautogui opencv-python numpy keyboard pywin32
+
+Or use the requirements file:
+
+    pip install -r utd_requirements.txt
+
+STEP 2: Test Your Setup
+───────────────────────────────────────────────────────────────────────────────
+Verify everything is installed correctly:
+
+    python utd_test.py
+
+This will check all dependencies and detect Roblox if running.
+
+STEP 3: Find Tower Positions
+───────────────────────────────────────────────────────────────────────────────
+1. Open Roblox and join Ultimate Tower Defense
+2. Run the position finder:
+
+    python utd_position_finder.py
+
+3. Move your mouse to where you want to place towers
+4. Press SPACE to record each position
+5. Press ESC when done
+
+STEP 4: Configure Your Strategy
+───────────────────────────────────────────────────────────────────────────────
+Edit utd_config.json with your recorded positions:
+
+    {
+      "strategy": {
+        "placements": [
+          {"wave": 0, "tower_slot": 1, "position": {"x": 400, "y": 300}},
+          {"wave": 2, "tower_slot": 2, "position": {"x": 500, "y": 300}}
+        ]
+      }
+    }
+
+STEP 5: Run the Bot
+───────────────────────────────────────────────────────────────────────────────
+Option A - Use the launcher (recommended):
+
+    python start_utd_bot.py
+
+Option B - Run directly:
+
+    python roblox_utd_autofarm.py
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎮 USAGE
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Start Roblox and join Ultimate Tower Defense
+2. Go to the lobby (don't start a game)
+3. Run the bot
+4. The bot will:
+   ✓ Start games automatically
+   ✓ Place towers based on your strategy
+   ✓ Upgrade towers at specified waves
+   ✓ Collect rewards
+   ✓ Restart and repeat
+
+CONTROLS:
+─────────
+  P     - Pause/Resume the bot
+  Q     - Quit the bot
+  Ctrl+C - Emergency stop
+
+═══════════════════════════════════════════════════════════════════════════════
+
+⚙️ CONFIGURATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Key Settings in utd_config.json:
+─────────────────────────────────────────────────────────────────────────────
+
+• window_name        - Roblox window title (default: "Roblox")
+• placement_delay    - Wait time between placements (0.5s recommended)
+• upgrade_delay      - Wait time between upgrades (0.3s recommended)
+• game_duration      - Expected game length in seconds (300 = 5 min)
+
+Tower Placement:
+─────────────────────────────────────────────────────────────────────────────
+
+• wave          - When to place (0 = start, 5 = wave 5, etc.)
+• tower_slot    - Which tower to use (1-6 from your inventory)
+• position      - Where to place (x, y coordinates)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📋 EXAMPLE STRATEGIES
+═══════════════════════════════════════════════════════════════════════════════
+
+BEGINNER (Easy Maps):
+─────────────────────────────────────────────────────────────────────────────
+{
+  "placements": [
+    {"wave": 0, "tower_slot": 1, "position": {"x": 400, "y": 300}},
+    {"wave": 0, "tower_slot": 1, "position": {"x": 500, "y": 300}}
+  ]
+}
+
+INTERMEDIATE:
+─────────────────────────────────────────────────────────────────────────────
+{
+  "placements": [
+    {"wave": 0, "tower_slot": 1, "position": {"x": 400, "y": 300}},
+    {"wave": 1, "tower_slot": 2, "position": {"x": 450, "y": 250}},
+    {"wave": 3, "tower_slot": 1, "position": {"x": 500, "y": 300}},
+    {"wave": 5, "tower_slot": 3, "position": {"x": 450, "y": 350}}
+  ]
+}
+
+ADVANCED (Hard Maps):
+─────────────────────────────────────────────────────────────────────────────
+{
+  "placements": [
+    {"wave": 0, "tower_slot": 1, "position": {"x": 400, "y": 300}},
+    {"wave": 0, "tower_slot": 1, "position": {"x": 500, "y": 300}},
+    {"wave": 2, "tower_slot": 2, "position": {"x": 450, "y": 250}},
+    {"wave": 5, "tower_slot": 1, "position": {"x": 400, "y": 350}},
+    {"wave": 8, "tower_slot": 3, "position": {"x": 500, "y": 350}},
+    {"wave": 10, "tower_slot": 4, "position": {"x": 350, "y": 300}}
+  ]
+}
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🔧 TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════════════
+
+Problem: Bot can't find Roblox window
+Solution: 
+  • Make sure Roblox is running
+  • Check window title contains "Roblox"
+  • Try windowed mode instead of fullscreen
+
+Problem: Towers placed in wrong positions
+Solution:
+  • Re-run utd_position_finder.py
+  • Keep Roblox window in same position
+  • Test positions manually first
+
+Problem: Bot clicks too fast
+Solution:
+  • Increase delays in config:
+    "placement_delay": 1.0
+    "upgrade_delay": 0.5
+
+Problem: Dependencies not installing
+Solution:
+  • Update pip: python -m pip install --upgrade pip
+  • Install one by one: pip install pyautogui
+  • Check Python version: python --version (need 3.11+)
+
+Problem: Keyboard module requires admin
+Solution:
+  • Run Command Prompt as Administrator
+  • Or use alternative: Remove keyboard import (manual control only)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+⚠️ IMPORTANT WARNINGS
+═══════════════════════════════════════════════════════════════════════════════
+
+1. USE AT YOUR OWN RISK
+   This bot may violate Roblox Terms of Service
+
+2. ACCOUNT PENALTIES POSSIBLE
+   Could result in warnings, suspensions, or bans
+
+3. EDUCATIONAL PURPOSES ONLY
+   Created for learning automation and Python programming
+
+4. NOT RESPONSIBLE FOR CONSEQUENCES
+   You assume all risks when using this bot
+
+5. MONITOR THE BOT
+   Don't leave completely unattended for long periods
+
+6. START WITH SHORT SESSIONS
+   Test thoroughly before extended farming
+
+═══════════════════════════════════════════════════════════════════════════════
+
+💡 PRO TIPS
+═══════════════════════════════════════════════════════════════════════════════
+
+✓ Start with a simple 2-3 tower strategy
+✓ Test positions manually before running bot
+✓ Use windowed mode for better window detection
+✓ Monitor the first few games to ensure it works
+✓ Adjust timing based on your PC performance
+✓ Create multiple config files for different maps
+✓ Take breaks - don't farm 24/7
+✓ Keep Roblox window in the same position
+✓ Close unnecessary programs to reduce lag
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📚 DOCUMENTATION FILES
+═══════════════════════════════════════════════════════════════════════════════
+
+• QUICKSTART.md         - Quick 5-minute setup guide
+• UTD_README.md         - Complete documentation
+• UTD_BOT_SUMMARY.md    - Feature summary and overview
+• INSTALLATION.txt      - This file
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🆘 NEED HELP?
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Run the test script:
+   python utd_test.py
+
+2. Read the documentation:
+   • QUICKSTART.md for quick solutions
+   • UTD_README.md for detailed info
+
+3. Check console output for error messages
+
+4. Verify configuration in utd_config.json
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎉 YOU'RE READY!
+═══════════════════════════════════════════════════════════════════════════════
+
+Everything is set up and ready to go!
+
+Quick Start:
+  1. python utd_test.py              (verify setup)
+  2. python utd_position_finder.py   (find positions)
+  3. Edit utd_config.json            (configure strategy)
+  4. python start_utd_bot.py         (launch bot)
+
+Or use the simple launcher:
+  python start_utd_bot.py
+
+Happy Farming! 🎮
+
+═══════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,59 @@
+{
+  "window_name": "Roblox",
+  "placement_delay": 0.5,
+  "upgrade_delay": 0.3,
+  "check_interval": 1.0,
+  "game_duration": 300,
+  "auto_restart": true,
+  "strategy": {
+    "description": "Basic farming strategy for UTD",
+    "placements": [
+      {
+        "wave": 0,
+        "tower_slot": 1,
+        "position": {"x": 400, "y": 300},
+        "comment": "First DPS tower - center left"
+      },
+      {
+        "wave": 0,
+        "tower_slot": 1,
+        "position": {"x": 500, "y": 300},
+        "comment": "Second DPS tower - center right"
+      },
+      {
+        "wave": 2,
+        "tower_slot": 2,
+        "position": {"x": 450, "y": 250},
+        "comment": "Support tower - center top"
+      },
+      {
+        "wave": 5,
+        "tower_slot": 1,
+        "position": {"x": 400, "y": 350},
+        "comment": "Third DPS tower - bottom left"
+      },
+      {
+        "wave": 8,
+        "tower_slot": 3,
+        "position": {"x": 500, "y": 350},
+        "comment": "Special tower - bottom right"
+      }
+    ],
+    "upgrades": {
+      "enabled": true,
+      "priority": "sequential",
+      "max_upgrades_per_tower": 5,
+      "upgrade_waves": [3, 6, 10, 15, 20]
+    }
+  },
+  "detection": {
+    "victory_screen": true,
+    "defeat_screen": true,
+    "reward_screen": true
+  },
+  "safety": {
+    "max_games": 100,
+    "max_runtime_hours": 8,
+    "pause_on_error": true
+  }
+}
