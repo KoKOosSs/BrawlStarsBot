@@ -1,0 +1,193 @@
+================================================================================
+                    🎮 ONE-LINE SCRIPT RUNNERS 🤖
+                         START HERE!
+================================================================================
+
+Your Python scripts have been converted to simple one-line commands!
+
+================================================================================
+                        ⚡ QUICKEST START ⚡
+================================================================================
+
+OPTION 1: Interactive Menu (EASIEST - Recommended for beginners)
+─────────────────────────────────────────────────────────────────
+    python3 launcher.py
+
+    Then just select from the menu! No commands to remember!
+
+
+OPTION 2: One-Line Commands (FASTEST - Recommended for quick access)
+─────────────────────────────────────────────────────────────────
+    Linux/Mac:      ./run.sh main
+    Windows:        run.bat main
+    Anywhere:       python3 quick_run.py main
+
+
+OPTION 3: Super Short Aliases (SHORTEST - For power users)
+─────────────────────────────────────────────────────────────────
+    source aliases.sh       (Load aliases first)
+    bot                     (Then use short commands!)
+
+================================================================================
+                        📋 QUICK COMMANDS
+================================================================================
+
+Run Brawl Stars Bot:
+    ./run.sh main           (Linux/Mac)
+    run.bat main            (Windows)
+    python3 quick_run.py main
+
+Run UTD Autofarm:
+    ./run.sh utd            (Linux/Mac)
+    run.bat utd             (Windows)
+    python3 quick_run.py utd
+
+Run Detection Test:
+    ./run.sh detect         (Linux/Mac)
+    run.bat detect          (Windows)
+    python3 quick_run.py detect
+
+Find Tower Positions:
+    ./run.sh utd-pos        (Linux/Mac)
+    run.bat utd-pos         (Windows)
+    python3 quick_run.py utd-pos
+
+Show All Commands:
+    ./run.sh                (Linux/Mac)
+    run.bat help            (Windows)
+    python3 quick_run.py help
+
+================================================================================
+                        🎯 WHAT WAS CREATED
+================================================================================
+
+✓ launcher.py          - Interactive menu (easiest!)
+✓ quick_run.py         - Cross-platform launcher
+✓ run.sh               - Shell script for Linux/Mac
+✓ run.bat              - Batch script for Windows
+✓ aliases.sh           - Super short aliases
+✓ Makefile             - Make commands (if you have make)
+
+✓ HOW_TO_RUN.md        - Complete guide (READ THIS!)
+✓ ONE_LINE_SCRIPTS.md  - Full documentation
+✓ QUICK_REFERENCE.md   - Quick reference card
+✓ RUN_SCRIPTS.txt      - Text summary
+✓ START_HERE.txt       - This file
+
+================================================================================
+                        🚀 FIRST TIME SETUP
+================================================================================
+
+Step 1: Make scripts executable (Linux/Mac only)
+────────────────────────────────────────────────
+    chmod +x run.sh quick_run.py launcher.py aliases.sh
+
+
+Step 2: Install dependencies
+────────────────────────────
+    ./run.sh install            (Linux/Mac)
+    run.bat install             (Windows)
+    pip install -r requirements.txt
+
+
+Step 3: Test your setup
+────────────────────────
+    ./run.sh utd-test           (Linux/Mac)
+    run.bat utd-test            (Windows)
+    python3 quick_run.py utd-test
+
+
+Step 4: Run your first script!
+────────────────────────────────
+    python3 launcher.py         (Interactive menu)
+    ./run.sh main               (Quick command)
+
+================================================================================
+                        📖 DOCUMENTATION
+================================================================================
+
+For complete instructions, read:
+
+    HOW_TO_RUN.md          - Complete guide with examples
+    QUICK_REFERENCE.md     - Quick reference card
+    ONE_LINE_SCRIPTS.md    - Full documentation
+
+For bot-specific docs:
+
+    README.md              - Brawl Stars bot
+    UTD_README.md          - UTD bot
+    QUICKSTART.md          - Quick start guide
+
+================================================================================
+                        💡 EXAMPLES
+================================================================================
+
+Example 1: Run main bot (Interactive)
+──────────────────────────────────────
+    python3 launcher.py
+    (Select option 1)
+
+
+Example 2: Run main bot (Quick command)
+────────────────────────────────────────
+    ./run.sh main           (Linux/Mac)
+    run.bat main            (Windows)
+
+
+Example 3: Run UTD autofarm
+────────────────────────────
+    ./run.sh utd            (Linux/Mac)
+    run.bat utd             (Windows)
+
+
+Example 4: Use super short aliases
+───────────────────────────────────
+    source aliases.sh       (Load aliases)
+    bot                     (Run Brawl Stars bot)
+    utd                     (Run UTD autofarm)
+    detect                  (Run detection test)
+
+================================================================================
+                        🐛 TROUBLESHOOTING
+================================================================================
+
+Problem: "Permission denied" (Linux/Mac)
+Solution: chmod +x run.sh quick_run.py launcher.py aliases.sh
+
+Problem: "Command not found"
+Solution: Use python3 launcher.py instead
+
+Problem: "Script not found"
+Solution: cd /vercel/sandbox
+
+Problem: "Import errors"
+Solution: pip install -r requirements.txt
+
+================================================================================
+                        ✨ SUMMARY
+================================================================================
+
+The EASIEST way to run scripts:
+
+    python3 launcher.py
+
+The QUICKEST way to run scripts:
+
+    ./run.sh main           (Linux/Mac)
+    run.bat main            (Windows)
+
+The SHORTEST way to run scripts:
+
+    source aliases.sh
+    bot
+
+================================================================================
+
+                    🎉 You're all set! 🎉
+
+            Choose your preferred method and start botting!
+
+                For help: python3 launcher.py
+                    or read HOW_TO_RUN.md
+
+================================================================================

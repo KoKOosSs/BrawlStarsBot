@@ -1,0 +1,157 @@
+================================================================================
+ONE-LINE SCRIPT RUNNERS - QUICK START
+================================================================================
+
+Your Python scripts can now be run with simple one-line commands!
+
+================================================================================
+FASTEST COMMANDS (Choose your platform)
+================================================================================
+
+LINUX/MAC:
+  ./run.sh main          # Run Brawl Stars bot
+  ./run.sh utd           # Run UTD autofarm
+  ./run.sh detect        # Run detection test
+  ./run.sh               # Show all commands
+
+WINDOWS:
+  run.bat main           # Run Brawl Stars bot
+  run.bat utd            # Run UTD autofarm
+  run.bat detect         # Run detection test
+  run.bat help           # Show all commands
+
+CROSS-PLATFORM (Python):
+  python3 quick_run.py main      # Run Brawl Stars bot
+  python3 quick_run.py utd       # Run UTD autofarm
+  python3 quick_run.py detect    # Run detection test
+  python3 quick_run.py help      # Show all commands
+
+================================================================================
+ALL AVAILABLE COMMANDS
+================================================================================
+
+BRAWL STARS BOT:
+  main, bot, start      - Run main Brawl Stars bot
+  detect, detection     - Run detection test
+  hsf, height           - Run height scale factor finder
+  cuda, gpu             - Test CUDA/GPU availability
+
+ROBLOX UTD BOT:
+  utd, tower            - Run Roblox UTD autofarm bot
+  utd-start, launcher   - Run UTD bot launcher menu
+  utd-pos, positions    - Run UTD position finder tool
+  utd-test, test-utd    - Test UTD bot dependencies
+
+UTILITIES:
+  install               - Install Brawl Stars bot dependencies
+  install-utd           - Install UTD bot dependencies
+  clean                 - Clean up temporary files
+
+================================================================================
+EXAMPLES
+================================================================================
+
+Run the main Brawl Stars bot:
+  ./run.sh main
+  run.bat main                    (Windows)
+  python3 quick_run.py main       (Cross-platform)
+
+Run UTD autofarm:
+  ./run.sh utd
+  run.bat utd                     (Windows)
+  python3 quick_run.py utd        (Cross-platform)
+
+Test your setup:
+  ./run.sh utd-test
+  run.bat utd-test                (Windows)
+  python3 quick_run.py utd-test   (Cross-platform)
+
+Find tower positions:
+  ./run.sh utd-pos
+  run.bat utd-pos                 (Windows)
+  python3 quick_run.py utd-pos    (Cross-platform)
+
+Install dependencies:
+  ./run.sh install
+  run.bat install                 (Windows)
+  pip install -r requirements.txt (Direct)
+
+================================================================================
+SUPER SHORT ALIASES (Linux/Mac only)
+================================================================================
+
+After running: source aliases.sh
+
+You can use even shorter commands:
+  bot              # Brawl Stars bot
+  detect           # Detection test
+  hsf              # HSF finder
+  cuda             # CUDA test
+  utd              # UTD autofarm
+  utd-start        # UTD launcher
+  utd-pos          # Position finder
+  utd-test         # UTD test
+
+To make aliases permanent, add to your shell config:
+  echo "source $(pwd)/aliases.sh" >> ~/.bashrc    # For bash
+  echo "source $(pwd)/aliases.sh" >> ~/.zshrc     # For zsh
+
+================================================================================
+FILES CREATED
+================================================================================
+
+  run.sh              - Shell script for Linux/Mac
+  run.bat             - Batch script for Windows
+  quick_run.py        - Cross-platform Python launcher
+  Makefile            - Make commands (if make is installed)
+  aliases.sh          - Bash aliases for super short commands
+  
+  ONE_LINE_SCRIPTS.md - Full documentation
+  QUICK_REFERENCE.md  - Quick reference card
+  RUN_SCRIPTS.txt     - This file
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+"Permission denied" on Linux/Mac:
+  chmod +x run.sh quick_run.py aliases.sh
+
+"make: command not found":
+  Use ./run.sh or python3 quick_run.py instead
+
+"Script not found":
+  Make sure you're in the project directory: cd /vercel/sandbox
+
+"Import errors":
+  Install dependencies: ./run.sh install or pip install -r requirements.txt
+
+================================================================================
+DOCUMENTATION
+================================================================================
+
+  ONE_LINE_SCRIPTS.md  - Complete guide to one-line commands
+  QUICK_REFERENCE.md   - Quick reference card
+  README.md            - Brawl Stars bot documentation
+  UTD_README.md        - UTD bot documentation
+  QUICKSTART.md        - Quick start guide
+  INSTALLATION.txt     - Installation instructions
+
+================================================================================
+SUMMARY
+================================================================================
+
+The EASIEST way to run your scripts:
+
+  Linux/Mac:    ./run.sh main
+  Windows:      run.bat main
+  Anywhere:     python3 quick_run.py main
+
+For help:
+  ./run.sh
+  run.bat help
+  python3 quick_run.py help
+
+Happy botting! 🎮🤖
+
+================================================================================
